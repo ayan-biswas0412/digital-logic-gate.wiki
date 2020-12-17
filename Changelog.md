@@ -17,4 +17,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - repository name changed and aligned with the npm library
-- Fixed typos in Indonesian translation from [@ekojs](https://github.com/ekojs).
+
