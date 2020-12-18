@@ -39,5 +39,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - minor change in the deploy script
 
+## [1.0.4] - 18-12-2020
+
+### Changed
+- Documentation update
+- Gate Components converted to functional component
+- All documentation changed to functional component
+- Basic Gates Table added to the Last of Readme
+
+
+
+
+    
+    
+    
+    
+
+
 
 
