@@ -12,3 +12,6 @@ You have to know about the basics of digital gates AND, OR, NOT, NAND, NOR, XOR 
 #### Some of the gates which are already developed please have a look at them
 Please see the usage manual in the main [Readme File](https://github.com/ayan-biswas0412/digital-logic-gate/blob/main/README.md)
 
+## Changelog
+We are committed to keep track our major changes and workflows of the entire package so we maintain a brief chnagelog to facilitate future developers , [Check the ChangeLog Here](https://github.com/ayan-biswas0412/digital-logic-gate/wiki/Changelog)
+
